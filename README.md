@@ -18,6 +18,8 @@ etwas Neues lerne, kommt es mit Beschreibung und Praxisbeispiel hier hinein.
 |---|---|---|---|
 | system | [systemd-dienste.md](system/systemd-dienste.md) | Dienste erstellen, steuern, Autostart, Rettungsanker | fibonacci-ping-pong-clock |
 | system | [logs-journalctl.md](system/logs-journalctl.md) | Logs lesen, filtern, live verfolgen | fibonacci-ping-pong-clock |
+| system | [mctomqtt-service.md](system/mctomqtt-service.md) | mctomqtt-Dienst steuern, Logs lesen, USB-Reset | meshcore (RpPiW-002) |
+| netzwerk | [arp-scan-nmap.md](netzwerk/arp-scan-nmap.md) | Geräte im Heimnetz finden, Ports scannen | meshcore, Pi-Suche |
 | python-umgebung | [venv-piwheels.md](python-umgebung/venv-piwheels.md) | venv auf dem Pi, PEP 668, piwheels | fibonacci-ping-pong-clock |
 
 ## Vorlage für neue Einträge
