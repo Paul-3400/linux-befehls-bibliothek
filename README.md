@@ -20,7 +20,10 @@ etwas Neues lerne, kommt es mit Beschreibung und Praxisbeispiel hier hinein.
 | system | [logs-journalctl.md](system/logs-journalctl.md) | Logs lesen, filtern, live verfolgen | fibonacci-ping-pong-clock |
 | system | [mctomqtt-service.md](system/mctomqtt-service.md) | mctomqtt-Dienst steuern, Logs lesen, USB-Reset | meshcore (RpPiW-002) |
 | netzwerk | [arp-scan-nmap.md](netzwerk/arp-scan-nmap.md) | Geräte im Heimnetz finden, Ports scannen | meshcore, Pi-Suche |
+| netzwerk | [fixe-ip-nmcli.md](netzwerk/fixe-ip-nmcli.md) | Fixe IP mit NetworkManager (nmcli), Gateway/DNS setzen | meshcore (RpPi4B-001, CoreScope) |
 | python-umgebung | [venv-piwheels.md](python-umgebung/venv-piwheels.md) | venv auf dem Pi, PEP 668, piwheels | fibonacci-ping-pong-clock |
+| docker | [docker-grundlagen.md](docker/docker-grundlagen.md) | Container installieren, starten, inspizieren (Mounts, Env), Logs, Autostart | meshcore (CoreScope, RpPi4B-001) |
+| dateien | [tee-heredoc.md](dateien/tee-heredoc.md) | Dateien ohne Editor schreiben (sudo tee mit Heredoc), nano-TERM-Fix | meshcore (mctomqtt-Config) |
 
 ## Vorlage für neue Einträge
 
